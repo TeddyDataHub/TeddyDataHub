@@ -1,4 +1,12 @@
 ## Hi there 👋
+My name is Teddy, and I'm a Data Analyst and Applied Mathematics & Statistics Student at University of South Africa (UNISA) interested in all things Data Science, Python, MySQL, Power BI/Tableau and AI!
+
+- 🔭 I’m currently working on **(https://github.com/TeddyDataHub/FraudShield)**, building an end-to-end banking analytics dashboard to identify and prevent fraudulent activity.
+- 🌱 I’m recently built a project for **Pharmacy OTC Sales Analysis**, processing and pivoting raw data to track pharmaceutical sales performance and trends.
+- 👯 I’m looking to collaborate on community data initiatives as the Provincial Representative for the **Unisa Developer Society (UDS)**!
+  - Send email on: teddymathabatha3@gmail.com
+  - Contact: +27 72 235 1747
+  - Linkedin: https://www.linkedin.com/in/teddy-mathabatha-3ba205223/
 
 <!--
 **TeddyDataHub/TeddyDataHub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
