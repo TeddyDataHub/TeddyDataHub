@@ -1,5 +1,5 @@
 ## Hi there 👋
-My name is Teddy, and I'm a Self-Taught Data Analyst and Applied Mathematics & Statistics Student at University of South Africa (UNISA) interested in all things Data Science, Python, MySQL, Power BI/Tableau and AI!
+My name is Teddy, and I'm a Self-Taught Data Analyst and Applied Mathematics & Statistics Student at University of South Africa (UNISA) interested in all things Data Science, Python, MySQL, Power BI/Tableau, AI and Web-Developer!
 
 - 🔭 I’m currently working on **(https://github.com/TeddyDataHub/FraudShield)**, building an end-to-end banking analytics dashboard to identify and prevent fraudulent activity.
 - 🌱 I’m recently built a project for **Pharmacy OTC Sales Analysis**, processing and pivoting raw data to track pharmaceutical sales performance and trends.
