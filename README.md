@@ -1,9 +1,9 @@
 ## Hi there 👋
-My name is Teddy, and I'm a Self-Taught Data Analyst and Applied Mathematics & Statistics Student at University of South Africa (UNISA) interested in all things Data Science, Python, MySQL, Power BI/Tableau, AI and Web-Developer!
+My name is Teddy Mathabatha, and I'm a Self-Taught Data Analyst and Applied Mathematics & Statistics Student at University of South Africa (UNISA) interested in all things Data Science, Python, MySQL, Power BI/Tableau, AI and Web-Developer!
 
 - 🔭 I’m currently working on **(https://github.com/TeddyDataHub/FraudShield)**, building an end-to-end banking analytics dashboard to identify and prevent fraudulent activity.
 - 🌱 I’m recently built a project for **Pharmacy OTC Sales Analysis**, processing and pivoting raw data to track pharmaceutical sales performance and trends.
-- 👯 I’m looking to collaborate on community data initiatives as the Provincial Representative for the **Unisa Developer Society (UDS)**!
+- 👯 I’m looking to collaborate on community data initiatives as the Provincial Representative for the **Unisa Developer Society (UDS)** and Community & Ecosystem manager for the **Limpopo Developer Ecosystem**!
   - Send email on: teddymathabatha3@gmail.com
   - Contact: +27 72 235 1747
   - Linkedin: https://www.linkedin.com/in/teddy-mathabatha-3ba205223/
